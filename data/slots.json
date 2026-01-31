@@ -1,0 +1,23 @@
+[
+  {
+    "slotId": "D1_S1",
+    "doctorId": "D1",
+    "start": "09:00",
+    "end": "10:00",
+    "capacity": 3
+  },
+  {
+    "slotId": "D1_S2",
+    "doctorId": "D1",
+    "start": "10:00",
+    "end": "11:00",
+    "capacity": 3
+  },
+  {
+    "slotId": "D1_S3",
+    "doctorId": "D1",
+    "start": "11:00",
+    "end": "12:00",
+    "capacity": 3
+  }
+]
